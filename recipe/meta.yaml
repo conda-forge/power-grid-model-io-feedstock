@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "power-grid-model-io" %}
-{% set version = "2.0.68" %}
+{% set version = "2.0.69" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: d6cbbcbbcaf58889313f7a752eeb785252ad1849a277aaf24884384b483193ff
+  sha256: a0df5c4ec8f25853d00dcf24e372cdddd24f78ef664f36e63577af60c462c00a
 
 build:
   noarch: python
